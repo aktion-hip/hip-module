@@ -1,0 +1,74 @@
+label: hip-images-page
+form:
+  properties:
+    title:
+      $type: textField
+      label: Title
+      required: true
+      i18n: true
+    navigationTitle:
+      $type: textField
+      label: Navigation title
+      i18n: true
+    windowTitle:
+      $type: textField
+      label: Window title
+      i18n: true
+    hideInNav:
+      $type: checkBoxField
+      defaultValue: false
+      label: Hide in navigation
+      buttonLabel: Hide
+    showBreadcrumb:
+      $type: checkBoxField
+      defaultValue: false
+      label: Show breadcrumb
+      buttonLabel: Show
+    keywords:
+      $type: textField
+      label: Keywords
+      i18n: true
+      rows: 3
+    description:
+      $type: textField
+      label: Description
+      i18n: true
+      rows: 5
+    teaser:
+      $type: richTextField
+      label: Teaser
+      i18n: true
+      required: false
+    damFolder:
+      $type: damLinkField
+      label: hip.page.images.folder
+      required: false
+    imagesPerPage:
+      $type: textField
+      label: hip.page.images.perPage
+      defaultValue: "10"
+  layout:
+    $type: tabbedLayout
+    tabs:
+      tabMain:
+        label: Main tab
+        fields:
+          - name: title
+          - name: navigationTitle
+          - name: windowTitle
+          - name: hideInNav
+          - name: showBreadcrumb
+      tabMeta:
+        label: Metadata
+        fields:
+          - name: keywords
+          - name: description
+      tabTeaser:
+        label: Teaser
+        fields:
+          - name: teaser
+      tabImages:
+        label: hip.page.images.tab
+        fields:
+          - name: damFolder
+          - name: imagesPerPage

@@ -14,6 +14,7 @@ git clone https://github.com/aktion-hip/vgz-module.git
 
 - Theme
 - Pages
+- Image gallery page (`hip-images-page`)
 - Components: Text, List, Bibliography
 
 ## Information on Magnolia CMS
