@@ -7,13 +7,14 @@ Magnolia light module for "Aktion HIP".
 ```
 mgnl jumpstart
 cd light-modules
-git clone https://github.com/aktion-hip/vgz-module.git
+git clone https://github.com/aktion-hip/hip-module.git
 ```
 
 ## Features
 
 - Theme
 - Pages
+- Image list page (`hip-images-page`)
 - Components: Text, List, Bibliography
 
 ## Information on Magnolia CMS

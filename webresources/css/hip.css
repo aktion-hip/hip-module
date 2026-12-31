@@ -212,3 +212,36 @@ h3.hipDefinitionList {
         display: none;
     }
 }
+
+.hip-images-page .hip-images-list {
+    margin-top: 1em;
+}
+
+.hip-images-page .hip-image-row {
+    margin-bottom: 2em;
+    align-items: flex-start;
+}
+
+.hip-images-page .hip-image-meta {
+    text-align: right;
+}
+
+.hip-images-page .hip-image-caption {
+    font-size: 1.1rem;
+    margin-bottom: 0.3em;
+}
+
+.hip-images-page .hip-image-date {
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+.hip-images-page .hip-image-picture img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.hip-images-page .hip-images-pagination {
+    margin-top: 1em;
+}

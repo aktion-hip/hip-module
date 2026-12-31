@@ -1,0 +1,5 @@
+title: hip-images-page
+templateScript: /hip-module/templates/pages/hip-images-page.ftl
+renderType: freemarker
+dialog: hip-module:pages/hip-images-page
+visible: true
