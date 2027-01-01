@@ -42,11 +42,12 @@ form:
     damFolder:
       $type: damLinkField
       label: hip.page.images.folder
-      required: false
+      required: true
     imagesPerPage:
       $type: textField
       label: hip.page.images.perPage
       defaultValue: "10"
+      required: true
   layout:
     $type: tabbedLayout
     tabs:
